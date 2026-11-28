@@ -98,8 +98,6 @@ summary { cursor: pointer; font-weight: 750; }
 .gallery-grid a { display: block; overflow: hidden; }
 .gallery-grid img { width: 100%; height: clamp(160px, 21vw, 283px); object-fit: cover; }
 .gallery-grid figcaption { color: var(--muted); font-size: .84rem; padding-top: .55rem; }
-.photo-sources { color: var(--muted); display: flex; align-items: center; flex-wrap: wrap; gap: 8px 18px; margin-top: 20px; font-size: .83rem; }
-.photo-sources a { color: var(--ice); text-decoration: underline; text-underline-offset: 3px; }
 
 .location { background: var(--panel); }
 .location-grid { padding-block: 62px; display: grid; grid-template-columns: 1.4fr 1fr; align-items: center; gap: 45px; }
