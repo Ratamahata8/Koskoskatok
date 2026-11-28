@@ -49,7 +49,7 @@ if (typeof dialog.showModal === "function") {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       const label = link.closest("figure")?.querySelector("figcaption")?.textContent ||
-        link.textContent.replace("↗", "").trim();
+        link.textContent.replace("→", "").trim();
       largePhoto.alt = link.querySelector("img")?.alt || label;
       largePhoto.src = new URL(link.getAttribute("href"), assetBase).href;
       caption.textContent = label;
