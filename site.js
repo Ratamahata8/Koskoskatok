@@ -41,6 +41,7 @@ setInterval(updateNextSession, 30_000);
 const dialog = document.querySelector("#photo-dialog");
 const largePhoto = dialog.querySelector("img");
 const caption = dialog.querySelector("p");
+const assetBase = document.querySelector('link[rel="stylesheet"]').href;
 
 if (typeof dialog.showModal === "function") {
   for (const link of document.querySelectorAll("[data-photo]")) {
@@ -50,7 +51,7 @@ if (typeof dialog.showModal === "function") {
       const label = link.closest("figure")?.querySelector("figcaption")?.textContent ||
         link.textContent.replace("↗", "").trim();
       largePhoto.alt = link.querySelector("img")?.alt || label;
-      largePhoto.src = link.href;
+      largePhoto.src = new URL(link.getAttribute("href"), assetBase).href;
       caption.textContent = label;
       dialog.showModal();
     });
